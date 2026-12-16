@@ -13,8 +13,8 @@
     "bootstrap-datepicker": "^1.10.1",
     "bootstrap-icons": "^1.13.2",
     "bootstrap5-tags": "^1.7.17",
-    "firebase": "^13.4.0",
-    "jquery": "^3.7.1",
+    "firebase": "^13.5.0",
+    "jquery": "^4.1.0",
     "js-loading-overlay": "^1.2.0",
     "nouislider": "^15.8.1"
   },
